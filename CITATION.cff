@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper and identify the repository commit used for the computation."
+title: "Holevo nonadditivity: a five-qubit needle in a haystack — verification code and certificate"
+type: software
+authors:
+  - family-names: Fang
+    given-names: Kun
+repository-code: "https://github.com/kunfang00/holevo-nonadditivity"
+keywords:
+  - quantum information
+  - Holevo nonadditivity
+  - minimum output entropy
+  - sum of squares
+  - exact arithmetic

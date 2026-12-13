@@ -1,0 +1,53 @@
+  PASS   All 36 conditional spectra from the mixed terms over F_5.
+  PASS   (2,1)  +++++-
+  PASS   (3,1)  --++--  min tangent >= 1050/10^6
+  PASS   (3,2)  --+++-  min tangent >= 312964/10^6
+  PASS   (4,1)  +--+--  min tangent >= 4205/10^6
+  PASS   (4,2)  +++++-
+  PASS   (4,3)  +++++-
+  PASS   (5,1)  +--+--  min tangent >= 788593/10^6
+  PASS   (5,2)  ++++--
+  PASS   (5,3)  +++++-
+  PASS   (5,4)  ++++--
+  PASS   Uniform endpoints. Equality only at rank two.
+  PASS   Gap bound in bits, conditional on the moment bound.
+  PASS   SHA-256 of witness.npz
+  PASS   SHA-256 of square.npz
+Building mod.cpp without OpenMP.
+Recomputing the integer certificate over 32 primes.
+Reconstructed the moment operators and integer Gram factors.
+   1/32    p = 67108471    weighted trace mod p = 55217264    (11 s)
+   2/32    p = 67108351    weighted trace mod p =  2190952    (18 s)
+   3/32    p = 67108201    weighted trace mod p = 14411064    (24 s)
+   4/32    p = 67108081    weighted trace mod p = 34781130    (31 s)
+   5/32    p = 67107871    weighted trace mod p = 55601053    (38 s)
+   6/32    p = 67107631    weighted trace mod p = 19387879    (45 s)
+   7/32    p = 67107541    weighted trace mod p = 36783306    (52 s)
+   8/32    p = 67107331    weighted trace mod p = 28156852    (59 s)
+   9/32    p = 67107301    weighted trace mod p = 14878481    (66 s)
+  10/32    p = 67107241    weighted trace mod p =  1178734    (73 s)
+  11/32    p = 67107151    weighted trace mod p = 28392122    (81 s)
+  12/32    p = 67106821    weighted trace mod p = 42022750    (88 s)
+  13/32    p = 67106761    weighted trace mod p = 62794571    (95 s)
+  14/32    p = 67106311    weighted trace mod p = 19481103    (102 s)
+  15/32    p = 67105771    weighted trace mod p = 61648786    (109 s)
+  16/32    p = 67105711    weighted trace mod p = 41311525    (116 s)
+  17/32    p = 67105501    weighted trace mod p = 27602170    (123 s)
+  18/32    p = 67105471    weighted trace mod p = 46386307    (130 s)
+  19/32    p = 67105201    weighted trace mod p = 54333721    (138 s)
+  20/32    p = 67105141    weighted trace mod p = 26540886    (145 s)
+  21/32    p = 67105081    weighted trace mod p = 44275856    (152 s)
+  22/32    p = 67104991    weighted trace mod p = 49056282    (159 s)
+  23/32    p = 67104931    weighted trace mod p = 10712026    (166 s)
+  24/32    p = 67104901    weighted trace mod p = 26471941    (173 s)
+  25/32    p = 67104871    weighted trace mod p =   683515    (180 s)
+  26/32    p = 67104841    weighted trace mod p = 12820026    (187 s)
+  27/32    p = 67104691    weighted trace mod p = 19382358    (194 s)
+  28/32    p = 67104601    weighted trace mod p =   733348    (201 s)
+  29/32    p = 67104571    weighted trace mod p = 62201493    (208 s)
+  30/32    p = 67104361    weighted trace mod p = 46514488    (215 s)
+  31/32    p = 67104061    weighted trace mod p = 36232886    (222 s)
+  32/32    p = 67104031    weighted trace mod p = 16067556    (229 s)
+  floor(weighted trace / D^2) = 25058419
+  PASS   Weighted trace < 2^30 D^2.
+PASS   Exact certificate verified. The common gap exceeds 0.00595714 bits.
